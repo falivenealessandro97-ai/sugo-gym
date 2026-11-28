@@ -1,0 +1,6 @@
+SUGO GYM — Installazione gratuita
+1. Estrai lo ZIP su Windows. Apri index.html per una prova locale.
+2. Per installare su iPhone, crea un account GitHub gratuito e un repository pubblico, ad esempio sugo-gym. Carica i file della cartella (non la cartella stessa) nella radice del repository. Non caricare mai backup o foto personali.
+3. Nel repository, Settings > Pages > Build and deployment > Deploy from a branch > main / (root) > Save. Usa l'indirizzo HTTPS pubblicato da GitHub Pages.
+4. Apri l'indirizzo in Safari su iPhone, premi Condividi > Aggiungi alla schermata Home. Apri l'app dalla nuova icona mentre sei online almeno una volta, poi prova la modalità aereo.
+Il codice è pubblico, ma i dati inseriti sono locali al browser/app e non vengono caricati su GitHub. Non c'è un blocco con PIN. Non condividere il dispositivo sbloccato. Esporta regolarmente backup dalla sezione Coach AI, perché iOS può cancellare i dati locali; browser diversi possono avere archivi separati. Il timer funziona a schermo aperto, non garantisce notifiche in background. Una sessione non salvata può andare persa chiudendo l'app. Il Coach AI richiede copia/incolla in ChatGPT; nessuna API o collegamento account automatico. Le foto sono compresse e la capacità locale è limitata.
